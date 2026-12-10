@@ -1,0 +1,23 @@
+# Dependencies
+**/node_modules/
+
+# Build and test output
+**/dist/
+**/coverage/
+
+# Local environment secrets; keep example templates
+.env
+.env.*
+!.env.example
+
+# Generated Prisma Client
+Backend/generated/prisma/
+
+# Local coding-agent metadata
+**/.agents/
+**/.claude/
+**/.windsurf/
+**/skills-lock.json
+
+# Logs
+*.log

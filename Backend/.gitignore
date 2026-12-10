@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+
+# Keep real environment files out of version control, but commit the template.
+.env
+.env.*
+!.env.example
+
+# Prisma Client is generated locally.
+/generated/prisma/
